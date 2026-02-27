@@ -1,0 +1,107 @@
+/* =============================
+   ROOT HEADER / NAV
+============================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* above page content */
+  background-color: var(--bg);
+  border-bottom: 1px solid #FFC2D1;
+}
+
+/* =============================
+   NAV CONTAINER
+============================= */
+
+.main-nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =============================
+   ROW 1 — LOGO | SEARCH | ACTIONS
+============================= */
+
+.main-nav__top {
+  display: grid;
+  grid-template-columns: auto 6fr 1fr;
+  align-items: center;
+  /* gap: 2rem; */
+  padding: var(--space-1) var(--space-8);
+  background-color: pink;
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* Search */
+.nav-search {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-search__input {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+/* =============================
+   ROW — MARQUEE
+============================= */
+
+.main-nav__marquee {
+  padding: 0.5rem 2rem;
+  font-size: 0.85rem;
+  text-align: center;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* =============================
+   ROW 3 — NAV LINKS
+============================= */
+
+.main-nav__bottom {
+  padding: 0.75rem 2rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links__item a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =============================
+   UX POLISH (DESKTOP)
+============================= */
+
+.nav-links__item a:hover,
+.nav-actions__link:hover {
+  text-decoration: underline;
+}
